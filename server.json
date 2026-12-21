@@ -3,7 +3,7 @@
   "name": "io.github.work517/archiveflow",
   "title": "Pullzip",
   "description": "Inspect, search and safely extract zip/7z/rar/tar archives; repair garbled CJK file names.",
-  "version": "0.8.18",
+  "version": "0.8.19",
   "repository": {
     "url": "https://github.com/work517/archiveflow-releases",
     "source": "github"
@@ -11,8 +11,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/work517/archiveflow-releases/releases/download/v0.8.18/archiveflow-0.8.18.mcpb",
-      "fileSha256": "2ce721ccc9fdb29465f2dff4810bd22be8a6da31268070e03de4052fe4c32f88",
+      "identifier": "https://github.com/work517/archiveflow-releases/releases/download/v0.8.19/archiveflow-0.8.19.mcpb",
+      "fileSha256": "9bf2626d92dc583cb6402e1e97f8b5046a846bb6d37a32d2e55bc5dfecb78535",
       "transport": {
         "type": "stdio"
       }
